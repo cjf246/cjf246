@@ -13,4 +13,4 @@
 
 **Contact**
 
-[![Notion](https://nebulous-pharaoh-f08.notion.site/24b8edaedcf980b4b559d0383312f688)
+[![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)](https://nebulous-pharaoh-f08.notion.site/24b8edaedcf980b4b559d0383312f688)
